@@ -1,11 +1,11 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-02T05:40-03:00",
+ "gerado_em": "2026-12-02T06:20-03:00",
  "fontes": {
   "medicao": {
    "nome": "SAR – Sistema de Acompanhamento de Reservatórios (ANA)",
    "url": "https://www.ana.gov.br/sar/",
-   "lido_em": "2026-12-02T05:40-03:00"
+   "lido_em": "2026-12-02T06:20-03:00"
   },
   "boletins": {
    "nome": "Agência Nacional de Águas e Saneamento Básico (ANA) – Coordenação de Marcos Regulatórios e Alocação de Água (COMAR)",
@@ -497,12 +497,12 @@
    "lat": -6.79821,
    "lon": -38.57026,
    "medicao": {
-    "data": "2026-12-01",
-    "volume_pct": 42.12,
-    "volume_hm3": 33.86,
+    "data": "2026-12-02",
+    "volume_pct": 41.95,
+    "volume_hm3": 33.72,
     "capacidade_hm3": 80.39,
-    "cota_m": 97.27,
-    "dias": 1
+    "cota_m": 97.25,
+    "dias": 0
    },
    "alertas": []
   },
@@ -735,12 +735,12 @@
    "lat": -14.90887,
    "lon": -41.96288,
    "medicao": {
-    "data": "2026-12-01",
-    "volume_pct": 33.84,
-    "volume_hm3": 1.55,
+    "data": "2026-12-02",
+    "volume_pct": 33.62,
+    "volume_hm3": 1.54,
     "capacidade_hm3": 4.58,
-    "cota_m": 696.8,
-    "dias": 1
+    "cota_m": 696.78,
+    "dias": 0
    },
    "alertas": []
   },
@@ -873,12 +873,12 @@
    "lat": -10.30119,
    "lon": -39.78479,
    "medicao": {
-    "data": "2026-12-01",
-    "volume_pct": 57.6,
-    "volume_hm3": 7.88,
+    "data": "2026-12-02",
+    "volume_pct": 57.46,
+    "volume_hm3": 7.86,
     "capacidade_hm3": 13.68,
-    "cota_m": 390.19,
-    "dias": 1
+    "cota_m": 390.18,
+    "dias": 0
    },
    "alertas": []
   },
