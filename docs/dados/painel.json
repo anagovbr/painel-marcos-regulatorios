@@ -1,11 +1,11 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-13T15:40-03:00",
+ "gerado_em": "2026-12-13T19:20-03:00",
  "fontes": {
   "medicao": {
    "nome": "SAR – Sistema de Acompanhamento de Reservatórios (ANA)",
    "url": "https://www.ana.gov.br/sar/",
-   "lido_em": "2026-12-13T15:40-03:00"
+   "lido_em": "2026-12-13T19:20-03:00"
   },
   "boletins": {
    "nome": "Agência Nacional de Águas e Saneamento Básico (ANA) – Coordenação de Marcos Regulatórios e Alocação de Água (COMAR)",
@@ -497,12 +497,12 @@
    "lat": -6.79821,
    "lon": -38.57026,
    "medicao": {
-    "data": "2026-12-12",
-    "volume_pct": 40.66,
-    "volume_hm3": 32.69,
+    "data": "2026-12-13",
+    "volume_pct": 40.58,
+    "volume_hm3": 32.62,
     "capacidade_hm3": 80.39,
-    "cota_m": 97.1,
-    "dias": 1
+    "cota_m": 97.09,
+    "dias": 0
    },
    "alertas": []
   },
