@@ -229,3 +229,68 @@ def test_horas_desde_a_ultima_leitura_da_comar():
     from zoneinfo import ZoneInfo
     agora = datetime(2026, 11, 28, 12, 40, tzinfo=ZoneInfo("America/Sao_Paulo"))
     assert confere_pagina.horas_desde("2026-11-26T10:40-03:00", agora) == 50
+
+
+def test_nenhuma_uf_por_queda_da_rede_sobe_sem_resposta_e_4xx_sobe_o_erro(monkeypatch):
+    import requests
+    from coletor.fontes import SemResposta
+    monkeypatch.setattr(sar_portal, "diagnostico_conexao", lambda: ["host IPv4 1.2.3.4: ConnectionRefusedError"])
+    res = [{"res_id": 1, "nome_sar": "TREMEDAL", "uf": "BA"}, {"res_id": 2, "nome_sar": "BICO DA PEDRA", "uf": "MG"}]
+
+    def http(st):
+        r = requests.Response()
+        r.status_code = st
+        return requests.HTTPError(str(st), response=r)
+
+    def cai(erros):
+        def ler(uf, d, s):
+            raise erros[uf]
+        return ler
+
+    with pytest.raises(SemResposta):
+        sar_portal.ultimas_medicoes(res, HOJE, 0, cai({"BA": requests.ConnectionError("x"), "MG": http(504)}))
+    with pytest.raises(requests.HTTPError):                     # API mudou: continua falhando na hora
+        sar_portal.ultimas_medicoes(res, HOJE, 0, cai({"BA": http(404), "MG": http(404)}))
+
+
+def test_diagnostico_mostra_o_erro_de_cada_endereco(monkeypatch):
+    import socket
+    v4 = (socket.AF_INET, socket.SOCK_STREAM, 6, "", ("177.15.65.132", 443))
+    v6 = (socket.AF_INET6, socket.SOCK_STREAM, 6, "", ("2804:301::1", 443, 0, 0))
+
+    class C:
+        def __init__(self, familia, *a):
+            self.familia = familia
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *a):
+            return False
+
+        def settimeout(self, s):
+            pass
+
+        def connect(self, destino):
+            raise ConnectionRefusedError("recusou") if self.familia == socket.AF_INET else OSError("sem rota")
+
+    monkeypatch.setattr(sar_portal.socket, "getaddrinfo", lambda *a, **k: [v4, v6])
+    monkeypatch.setattr(sar_portal.socket, "socket", C)
+    a, b = sar_portal.diagnostico_conexao()
+    assert "IPv4 177.15.65.132: ConnectionRefusedError" in a and "IPv6 2804:301::1: OSError" in b
+
+
+def test_sar_fora_do_ar_nao_falha_nem_grava(tmp_path, monkeypatch):
+    from coletor.fontes import SemResposta
+    painel, out = tmp_path / "painel.json", tmp_path / "saida"
+    painel.write_text("como estava", encoding="utf-8")
+    monkeypatch.setattr(config, "PAINEL", painel)
+    monkeypatch.setenv("GITHUB_OUTPUT", str(out))
+
+    def cai(*a, **k):
+        raise SemResposta("nenhuma UF respondeu")
+
+    monkeypatch.setattr(sar_portal, "ultimas_medicoes", cai)
+    assert atualiza.main([]) == 0
+    assert painel.read_text(encoding="utf-8") == "como estava"
+    assert out.read_text(encoding="utf-8").split() == ["leu=false", "mudou=false"]

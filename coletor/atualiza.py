@@ -7,7 +7,8 @@
                                       lê as duas fontes e lista as diferenças, valor a valor (para trocar de fonte)
 
 Os alertas ficam ao lado do valor e nunca o alteram: o painel mostra o que o SAR publica. Se algum açude do cadastro
-não casar com a fonte, a rodada falha e o painel.json anterior fica como está.
+não casar com a fonte, a rodada falha e o painel.json anterior fica como está. Se a fonte inteira não responder, a
+rodada não falha nem publica: a página fica com a última leitura, e o confere_pagina.py avisa se ela passar de 3 horas.
 """
 import argparse
 import json
@@ -114,6 +115,14 @@ def anteriores():
             for r in p["reservatorios"] if r.get("medicao") and r["medicao"].get("data")}
 
 
+def saida(**valores):
+    """Saídas do passo para o workflow: leu (a fonte respondeu) e mudou (o conteúdo é outro)."""
+    if os.environ.get("GITHUB_OUTPUT"):
+        with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
+            for k, v in valores.items():
+                f.write(f"{k}={'true' if v else 'false'}\n")
+
+
 def main(argv=None):
     sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser()
@@ -129,7 +138,13 @@ def main(argv=None):
     bol = json.loads(config.BOLETINS.read_text(encoding="utf-8"))
     entram = [r for r in reservatorios if bol["sistemas"].get(r["sistema"], {}).get("no_painel")]
     fonte = fontes.carregar(config.FONTE)
-    medicoes = fonte.ultimas_medicoes(entram, agora.date(), busca_anterior_dias=config.BUSCA_MEDICAO_ANTERIOR_DIAS)
+    try:
+        medicoes = fonte.ultimas_medicoes(entram, agora.date(), busca_anterior_dias=config.BUSCA_MEDICAO_ANTERIOR_DIAS)
+    except fontes.SemResposta as e:
+        # não grava nem publica: o painel.json do Git só tem a hora do último commit, mais velha que a da página no ar
+        print(f"::warning::{fonte.NOME}: {e}; a página fica com a última leitura publicada.")
+        saida(leu=False, mudou=False)
+        return 0
     # açude que a fonte não devolveu (UF sem resposta da API) fica com a medição já publicada
     for rid, m in anteriores().items():
         medicoes.setdefault(rid, m)
@@ -149,9 +164,7 @@ def main(argv=None):
     config.PAINEL.parent.mkdir(parents=True, exist_ok=True)
     config.PAINEL.write_text(json.dumps(painel, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print("gravado", config.PAINEL.relative_to(config.RAIZ), "(conteúdo mudou)" if mudou else "(só a hora da leitura)")
-    if os.environ.get("GITHUB_OUTPUT"):
-        with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
-            f.write(f"mudou={'true' if mudou else 'false'}\n")
+    saida(leu=True, mudou=mudou)
     return 0
 
 

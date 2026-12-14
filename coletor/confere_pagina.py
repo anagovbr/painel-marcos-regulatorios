@@ -5,8 +5,8 @@ LIMITE_HORAS. Falha (e o workflow abre issue) quando tem.
     python -m coletor.confere_pagina
 
 Pega o que as rodadas sozinhas não acusam: publicação do Pages recusada várias vezes seguidas (a rodada não falha por
-isso, porque a seguinte publica de novo), cron-job.org parado ou token vencido (aí só a reserva do schedule roda, a
-cada 4 a 7 horas).
+isso, porque a seguinte publica de novo), SAR fora do ar por horas (a rodada sem resposta não publica), cron-job.org
+parado ou token vencido (aí só a reserva do schedule roda, a cada 4 a 7 horas).
 """
 import sys
 from datetime import datetime
@@ -57,8 +57,9 @@ def main():
     h = idade_horas(p, agora)
     print(f"página no ar: última leitura em {p['fontes']['medicao']['lido_em']} ({h:.1f} h atrás)")
     if h > LIMITE_HORAS:
-        print(f"::error::A página no ar está há {h:.0f} horas sem atualizar (limite: {LIMITE_HORAS} h). Veja se as "
-              f"publicações do Pages estão falhando e se os disparos do cron-job.org estão chegando.")
+        print(f"::error::A página no ar está há {h:.0f} horas sem atualizar (limite: {LIMITE_HORAS} h). Veja se o "
+              f"SAR está respondendo aos robôs, se as publicações do Pages estão falhando e se os disparos do "
+              f"cron-job.org estão chegando.")
         return 1
     return 0 if comar_em_dia(agora) else 1
 

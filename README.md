@@ -86,8 +86,9 @@ falha, abre-se uma issue neste repositório. Em falha que se repete, só a prime
 funcionar fecha a issue de falha. Quedas passageiras não viram falha: as consultas ao gov.br e à API do SAR tentam de
 novo, a UF que a API não responde fica com a medição anterior e a publicação do Pages tenta duas vezes e, se falhar,
 fica para a rodada seguinte. Em compensação, toda rodada do vigia confere a página no ar e falha se a última leitura
-publicada tiver mais de 3 horas (`coletor/confere_pagina.py`): isso pega Pages fora do ar, cron-job.org parado e token
-vencido. A página da COMAR no gov.br recusa os robôs com frequência (20 a 27/11/2026: 24 issues seguidas, todas na
+publicada tiver mais de 3 horas (`coletor/confere_pagina.py`): isso pega Pages fora do ar, cron-job.org parado, token
+vencido e SAR fora do ar. Se a API do SAR não responder para nenhuma UF (13 e 14/12/2026: 3 rodadas), a rodada não falha
+nem publica: a página fica com a última leitura e a hora dela, e o log traz o resultado da conexão por IPv4 e por IPv6. A página da COMAR no gov.br recusa os robôs com frequência (20 a 27/11/2026: 24 issues seguidas, todas na
 leitura da pasta da COMAR): sem resposta, o vigia pula a COMAR, fica com os boletins que já tem e segue com as medições.
 A hora da última leitura boa vai em `docs/dados/estado.json`, que só existe na página publicada (fora do Git), e o
 aviso sai se ela passar de 48 horas.

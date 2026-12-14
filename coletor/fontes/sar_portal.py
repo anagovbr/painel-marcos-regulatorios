@@ -6,10 +6,14 @@ o campo `codigo` vem nulo, então o casamento é pelo nome dentro da UF (coluna 
 vem como "-", "" ou "null". Para o tipoSistema 1 (Nordeste e Semiárido) a API pede siglaUf.
 """
 import re
+import socket
 import unicodedata
 from datetime import datetime
+from urllib.parse import urlsplit
 
 import requests
+
+from . import SemResposta
 
 API = "https://www.ana.gov.br/sar/restportal/api/"
 NOME = "SAR – Sistema de Acompanhamento de Reservatórios (ANA)"
@@ -69,6 +73,35 @@ def linhas_uf(uf, hoje, sessao=None, tentativas=4, espera=15):
     raise erro
 
 
+def passageiro(e):
+    """Queda de rede ou do servidor (5xx). Erro do pedido (4xx) ou resposta ilegível não é: pode ser mudança na API."""
+    if isinstance(e, (requests.ConnectionError, requests.Timeout)):
+        return True
+    return getattr(e, "response", None) is not None and e.response.status_code >= 500
+
+
+def diagnostico_conexao(url=API, espera=10):
+    """Uma linha por endereço (IPv4 e IPv6) do servidor, com o resultado da conexão. O erro do requests só traz o do
+    último endereço tentado: em 13 e 14/12/2026 era "Network is unreachable", do IPv6, que o runner do GitHub não
+    alcança, e o motivo da falha no IPv4 se perdia."""
+    host = urlsplit(url).hostname
+    try:
+        enderecos = socket.getaddrinfo(host, 443, type=socket.SOCK_STREAM)
+    except OSError as e:
+        return [f"{host}: o nome não resolveu ({e})"]
+    linhas = []
+    for familia, tipo, proto, _, destino in enderecos:
+        try:
+            with socket.socket(familia, tipo, proto) as c:
+                c.settimeout(espera)
+                c.connect(destino)
+            r = "conectou"
+        except OSError as e:
+            r = f"{type(e).__name__}: {e}"
+        linhas.append(f"{host} {'IPv6' if familia == socket.AF_INET6 else 'IPv4'} {destino[0]}: {r}")
+    return linhas
+
+
 def medicao(x):
     return {"data": data_br(x.get("data")), "volume_pct": num(x.get("volumeUtil")), "volume_hm3": num(x.get("volume")),
             "capacidade_hm3": num(x.get("capacidade")), "cota_m": num(x.get("cota"))}
@@ -96,7 +129,8 @@ def ultimas_medicoes(reservatorios, hoje, busca_anterior_dias=0, ler=linhas_uf):
 
     UF que a API não respondeu, mesmo depois das novas tentativas de linhas_uf, fica fora do resultado, e quem chama
     mantém a medição anterior dos açudes dela (a API cai por alguns minutos de vez em quando: 13/10/2026, MG, 504 por
-    mais de 1,5 min). Só se nenhuma UF responder a falha sobe e a rodada falha."""
+    mais de 1,5 min). Se nenhuma UF responder por queda da rede ou do servidor, sobe SemResposta; por outro motivo, sobe
+    o próprio erro e a rodada falha."""
     from datetime import timedelta
 
     def tentar(uf, dia, s):
@@ -116,7 +150,11 @@ def ultimas_medicoes(reservatorios, hoje, busca_anterior_dias=0, ler=linhas_uf):
             if linhas is not None:
                 por_uf[uf] = linhas
         if not por_uf:
-            raise erros[-1]
+            if not all(passageiro(e) for e in erros):
+                raise erros[-1]
+            for linha in diagnostico_conexao():
+                print(f"   conexão com {linha}")
+            raise SemResposta(f"nenhuma UF respondeu ({type(erros[-1]).__name__})") from erros[-1]
         lidos = [r for r in reservatorios if r["uf"] in por_uf]
         saida = {rid: medicao(x) for rid, x in casar(lidos, por_uf).items()}
         recuo = 30

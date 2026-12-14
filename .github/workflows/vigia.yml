@@ -55,6 +55,8 @@ jobs:
       - name: Boletins da COMAR
         run: python -m coletor.vigia_boletins --avisos avisos.md
 
+      # SAR inteiro sem resposta (leu=false): a rodada não falha nem publica, e a página no ar fica com a última leitura e a
+      # hora dela; o aviso só sai se passar de 3 horas (coletor/confere_pagina.py, no vigia)
       - name: Medições do SAR
         id: medicoes
         run: python -m coletor.atualiza
@@ -73,6 +75,7 @@ jobs:
           git push
 
       - uses: actions/upload-pages-artifact@v3
+        if: steps.medicoes.outputs.leu == 'true'
         with:
           path: docs
 
@@ -81,6 +84,7 @@ jobs:
       # o que vira issue (coletor/confere_pagina.py, no vigia).
       - name: Publicar a página
         id: publica1
+        if: steps.medicoes.outputs.leu == 'true'
         continue-on-error: true
         uses: actions/deploy-pages@v4
 
@@ -107,7 +111,7 @@ jobs:
         run: python -m coletor.confere_pagina
 
       - name: Fechar a issue de falha, se o robô voltou a funcionar
-        if: success()
+        if: success() && steps.medicoes.outputs.leu == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

@@ -60,6 +60,8 @@ jobs:
       - name: Instalar dependências
         run: pip install -r requirements.txt
 
+      # SAR inteiro sem resposta (leu=false): a rodada não falha nem publica, e a página no ar fica com a última leitura e a
+      # hora dela; o aviso só sai se passar de 3 horas (coletor/confere_pagina.py, no vigia)
       - name: Medições do SAR
         id: medicoes
         run: python -m coletor.atualiza
@@ -77,9 +79,11 @@ jobs:
       # o estado.json (hora da última leitura boa da COMAR, gravado pelo vigia) só existe na página publicada; sem isto,
       # esta publicação o apagaria
       - name: Manter o estado.json publicado
+        if: steps.medicoes.outputs.leu == 'true'
         run: python -c "from coletor.vigia_boletins import manter_estado_publicado as m; m()"
 
       - uses: actions/upload-pages-artifact@v3
+        if: steps.medicoes.outputs.leu == 'true'
         with:
           path: docs
 
@@ -88,6 +92,7 @@ jobs:
       # o que vira issue (coletor/confere_pagina.py, no vigia).
       - name: Publicar a página
         id: publica1
+        if: steps.medicoes.outputs.leu == 'true'
         continue-on-error: true
         uses: actions/deploy-pages@v4
 
@@ -102,7 +107,7 @@ jobs:
         uses: actions/deploy-pages@v4
 
       - name: Fechar a issue de falha, se o robô voltou a funcionar
-        if: success()
+        if: success() && steps.medicoes.outputs.leu == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
