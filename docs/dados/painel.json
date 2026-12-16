@@ -1,21 +1,21 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-16T12:20-03:00",
+ "gerado_em": "2026-12-16T16:42-03:00",
  "fontes": {
   "medicao": {
    "nome": "SAR – Sistema de Acompanhamento de Reservatórios (ANA)",
    "url": "https://www.ana.gov.br/sar/",
-   "lido_em": "2026-12-16T12:20-03:00"
+   "lido_em": "2026-12-16T16:42-03:00"
   },
   "boletins": {
    "nome": "Agência Nacional de Águas e Saneamento Básico (ANA) – Coordenação de Marcos Regulatórios e Alocação de Água (COMAR)",
    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios",
-   "lido_em": "2026-12-16T00:40-03:00"
+   "lido_em": "2026-12-16T16:40-03:00"
   }
  },
  "criterio": {
-  "boletim_mais_recente": "2026-10",
-  "rotulo": "outubro de 2026",
+  "boletim_mais_recente": "2026-11",
+  "rotulo": "novembro de 2026",
   "janela_meses": 2,
   "janela_medicao_dias": 30,
   "busca_medicao_dias": 730
@@ -28,10 +28,10 @@
    "pagina_comar": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/pb",
    "nota": "",
    "boletim": {
-    "mes": "2026-10",
-    "rotulo": "outubro de 2026",
-    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/pocoes-epitacio-pessoa_10-2026.pdf",
-    "publicado_em": "10/11/2026 11h36",
+    "mes": "2026-11",
+    "rotulo": "novembro de 2026",
+    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/pocoes-epitacio-pessoa_11-2026.pdf",
+    "publicado_em": "16/12/2026 15h48",
     "campanha": "2026-2027"
    }
   },
@@ -42,10 +42,10 @@
    "pagina_comar": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/pb",
    "nota": "",
    "boletim": {
-    "mes": "2026-10",
-    "rotulo": "outubro de 2026",
-    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/sume_10-2026.pdf",
-    "publicado_em": "10/11/2026 11h37",
+    "mes": "2026-11",
+    "rotulo": "novembro de 2026",
+    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/sume_11-2026.pdf",
+    "publicado_em": "16/12/2026 15h48",
     "campanha": "2026-2027"
    }
   },
@@ -56,10 +56,10 @@
    "pagina_comar": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/pb",
    "nota": "",
    "boletim": {
-    "mes": "2026-10",
-    "rotulo": "outubro de 2026",
-    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/curema-mae-dagua_10-2026.pdf",
-    "publicado_em": "10/11/2026 11h36",
+    "mes": "2026-11",
+    "rotulo": "novembro de 2026",
+    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/curema-mae-dagua_11-2026.pdf",
+    "publicado_em": "16/12/2026 15h49",
     "campanha": "2026-2027"
    }
   },
@@ -70,10 +70,10 @@
    "pagina_comar": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/pb",
    "nota": "",
    "boletim": {
-    "mes": "2026-10",
-    "rotulo": "outubro de 2026",
-    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/lagoa-do-arroz_10-2026.pdf",
-    "publicado_em": "10/11/2026 11h36",
+    "mes": "2026-11",
+    "rotulo": "novembro de 2026",
+    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/lagoa-do-arroz_11-2026.pdf",
+    "publicado_em": "16/12/2026 15h48",
     "campanha": "2026-2027"
    }
   },
@@ -84,10 +84,10 @@
    "pagina_comar": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/pb",
    "nota": "",
    "boletim": {
-    "mes": "2026-10",
-    "rotulo": "outubro de 2026",
-    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/avidos-sao-goncalo_10-2026.pdf",
-    "publicado_em": "10/11/2026 11h36",
+    "mes": "2026-11",
+    "rotulo": "novembro de 2026",
+    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/avidos-sao-goncalo_11-2026.pdf",
+    "publicado_em": "16/12/2026 15h49",
     "campanha": "2026-2027"
    }
   },
@@ -98,10 +98,10 @@
    "pagina_comar": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/pb",
    "nota": "",
    "boletim": {
-    "mes": "2026-10",
-    "rotulo": "outubro de 2026",
-    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/santa-ines_10-2026.pdf",
-    "publicado_em": "10/11/2026 11h36",
+    "mes": "2026-11",
+    "rotulo": "novembro de 2026",
+    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/santa-ines_11-2026.pdf",
+    "publicado_em": "16/12/2026 15h48",
     "campanha": "2026-2027"
    }
   },
@@ -112,10 +112,10 @@
    "pagina_comar": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/rn",
    "nota": "",
    "boletim": {
-    "mes": "2026-10",
-    "rotulo": "outubro de 2026",
-    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/armando-ribeiro-mendubim_10-2026.pdf",
-    "publicado_em": "10/11/2026 11h36",
+    "mes": "2026-11",
+    "rotulo": "novembro de 2026",
+    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/armando-ribeiro-mendubim_11-2026.pdf",
+    "publicado_em": "16/12/2026 15h49",
     "campanha": "2026-2027"
    }
   },
@@ -126,10 +126,10 @@
    "pagina_comar": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/rn",
    "nota": "",
    "boletim": {
-    "mes": "2026-10",
-    "rotulo": "outubro de 2026",
-    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/cruzeta_10-2026.pdf",
-    "publicado_em": "10/11/2026 11h36",
+    "mes": "2026-11",
+    "rotulo": "novembro de 2026",
+    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/cruzeta_11-2026.pdf",
+    "publicado_em": "16/12/2026 15h49",
     "campanha": "2026-2027"
    }
   },
@@ -140,10 +140,10 @@
    "pagina_comar": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/rn",
    "nota": "No SAR, o açude Santo Antônio se chama Sabugi.",
    "boletim": {
-    "mes": "2026-10",
-    "rotulo": "outubro de 2026",
-    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/sabugi_10-2026.pdf",
-    "publicado_em": "10/11/2026 11h36",
+    "mes": "2026-11",
+    "rotulo": "novembro de 2026",
+    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/sabugi_11-2026.pdf",
+    "publicado_em": "16/12/2026 15h48",
     "campanha": "2026-2027"
    }
   },
@@ -154,10 +154,10 @@
    "pagina_comar": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/rn",
    "nota": "",
    "boletim": {
-    "mes": "2026-10",
-    "rotulo": "outubro de 2026",
-    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/marechal-dutra_10-2026.pdf",
-    "publicado_em": "10/11/2026 11h36",
+    "mes": "2026-11",
+    "rotulo": "novembro de 2026",
+    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/marechal-dutra_11-2026.pdf",
+    "publicado_em": "16/12/2026 15h48",
     "campanha": "2026-2027"
    }
   },
@@ -168,10 +168,10 @@
    "pagina_comar": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/ba",
    "nota": "",
    "boletim": {
-    "mes": "2026-10",
-    "rotulo": "outubro de 2026",
-    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/anage_10-2026.pdf",
-    "publicado_em": "10/11/2026 11h36",
+    "mes": "2026-11",
+    "rotulo": "novembro de 2026",
+    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/anage_11-2026.pdf",
+    "publicado_em": "16/12/2026 15h49",
     "campanha": "2026-2027"
    }
   },
@@ -196,10 +196,10 @@
    "pagina_comar": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/ba",
    "nota": "",
    "boletim": {
-    "mes": "2026-10",
-    "rotulo": "outubro de 2026",
-    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/ceraima_10-2026.pdf",
-    "publicado_em": "10/11/2026 11h36",
+    "mes": "2026-11",
+    "rotulo": "novembro de 2026",
+    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/ceraima_11-2026.pdf",
+    "publicado_em": "16/12/2026 15h49",
     "campanha": "2026-2027"
    }
   },
@@ -210,10 +210,10 @@
    "pagina_comar": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/ba",
    "nota": "",
    "boletim": {
-    "mes": "2026-10",
-    "rotulo": "outubro de 2026",
-    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/champrao_10-2026.pdf",
-    "publicado_em": "10/11/2026 11h36",
+    "mes": "2026-11",
+    "rotulo": "novembro de 2026",
+    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/champrao_11-2026.pdf",
+    "publicado_em": "16/12/2026 15h49",
     "campanha": null
    }
   },
@@ -224,10 +224,10 @@
    "pagina_comar": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/ba",
    "nota": "",
    "boletim": {
-    "mes": "2026-10",
-    "rotulo": "outubro de 2026",
-    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/miroros_10-2026.pdf",
-    "publicado_em": "10/11/2026 11h36",
+    "mes": "2026-11",
+    "rotulo": "novembro de 2026",
+    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/miroros_11-2026.pdf",
+    "publicado_em": "16/12/2026 15h48",
     "campanha": "2026-2027"
    }
   },
@@ -238,10 +238,10 @@
    "pagina_comar": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/ba",
    "nota": "",
    "boletim": {
-    "mes": "2026-10",
-    "rotulo": "outubro de 2026",
-    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/tremedal_10-2026.pdf",
-    "publicado_em": "10/11/2026 11h37",
+    "mes": "2026-11",
+    "rotulo": "novembro de 2026",
+    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/tremedal_11-2026.pdf",
+    "publicado_em": "16/12/2026 15h48",
     "campanha": null
    }
   },
@@ -252,10 +252,10 @@
    "pagina_comar": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/ba",
    "nota": "",
    "boletim": {
-    "mes": "2026-10",
-    "rotulo": "outubro de 2026",
-    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/truvisco_10-2026.pdf",
-    "publicado_em": "10/11/2026 11h37",
+    "mes": "2026-11",
+    "rotulo": "novembro de 2026",
+    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/truvisco_11-2026.pdf",
+    "publicado_em": "16/12/2026 15h48",
     "campanha": "2026-2027"
    }
   },
@@ -266,10 +266,10 @@
    "pagina_comar": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/ba",
    "nota": "",
    "boletim": {
-    "mes": "2026-10",
-    "rotulo": "outubro de 2026",
-    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/zabumbao_10-2026.pdf",
-    "publicado_em": "10/11/2026 11h37",
+    "mes": "2026-11",
+    "rotulo": "novembro de 2026",
+    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/zabumbao_11-2026.pdf",
+    "publicado_em": "16/12/2026 15h48",
     "campanha": "2026-2027"
    }
   },
@@ -280,10 +280,10 @@
    "pagina_comar": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/ba",
    "nota": "",
    "boletim": {
-    "mes": "2026-10",
-    "rotulo": "outubro de 2026",
-    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/estreito-cova-da-mandioca_10-2026.pdf",
-    "publicado_em": "10/11/2026 11h36",
+    "mes": "2026-11",
+    "rotulo": "novembro de 2026",
+    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/estreito-cova-da-mandioca_11-2026.pdf",
+    "publicado_em": "16/12/2026 15h49",
     "campanha": "2026-2027"
    }
   },
@@ -294,10 +294,10 @@
    "pagina_comar": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/mg",
    "nota": "",
    "boletim": {
-    "mes": "2026-10",
-    "rotulo": "outubro de 2026",
-    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/bico-da-pedra_10-2026.pdf",
-    "publicado_em": "10/11/2026 11h36",
+    "mes": "2026-11",
+    "rotulo": "novembro de 2026",
+    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/bico-da-pedra_11-2026.pdf",
+    "publicado_em": "16/12/2026 15h49",
     "campanha": "2026-2027"
    }
   },
@@ -308,10 +308,10 @@
    "pagina_comar": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/ba",
    "nota": "",
    "boletim": {
-    "mes": "2026-10",
-    "rotulo": "outubro de 2026",
-    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/andorinha-ii_10-2026.pdf",
-    "publicado_em": "10/11/2026 11h36",
+    "mes": "2026-11",
+    "rotulo": "novembro de 2026",
+    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/andorinha-ii_11-2026.pdf",
+    "publicado_em": "16/12/2026 15h49",
     "campanha": "2026-2027"
    }
   },
@@ -322,10 +322,10 @@
    "pagina_comar": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/pe",
    "nota": "",
    "boletim": {
-    "mes": "2026-09",
-    "rotulo": "setembro de 2026",
-    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/barra-do-jua_09-2026.pdf",
-    "publicado_em": "15/10/2026 11h30",
+    "mes": "2026-11",
+    "rotulo": "novembro de 2026",
+    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/barra-do-jua_11-2026.pdf",
+    "publicado_em": "16/12/2026 15h49",
     "campanha": "2026-2027"
    }
   },
@@ -336,10 +336,10 @@
    "pagina_comar": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/ba",
    "nota": "",
    "boletim": {
-    "mes": "2026-10",
-    "rotulo": "outubro de 2026",
-    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/cocorobo_10-2026.pdf",
-    "publicado_em": "10/11/2026 11h36",
+    "mes": "2026-11",
+    "rotulo": "novembro de 2026",
+    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/cocorobo_11-2026.pdf",
+    "publicado_em": "16/12/2026 15h49",
     "campanha": "2026-2027"
    }
   },
@@ -350,10 +350,24 @@
    "pagina_comar": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/rn",
    "nota": "",
    "boletim": {
-    "mes": "2026-10",
-    "rotulo": "outubro de 2026",
-    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/poco-branco_10-2026.pdf",
-    "publicado_em": "10/11/2026 11h36",
+    "mes": "2026-11",
+    "rotulo": "novembro de 2026",
+    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/poco-branco_11-2026.pdf",
+    "publicado_em": "16/12/2026 15h48",
+    "campanha": "2026-2027"
+   }
+  },
+  {
+   "id": "itans",
+   "nome": "Itans",
+   "ufs": "RN",
+   "pagina_comar": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/rn",
+   "nota": "",
+   "boletim": {
+    "mes": "2026-11",
+    "rotulo": "novembro de 2026",
+    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/itans_11-2026.pdf",
+    "publicado_em": "16/12/2026 15h49",
     "campanha": "2026-2027"
    }
   },
@@ -364,10 +378,10 @@
    "pagina_comar": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/pe",
    "nota": "",
    "boletim": {
-    "mes": "2026-10",
-    "rotulo": "outubro de 2026",
-    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/serrinha-ii_10-2026.pdf",
-    "publicado_em": "10/11/2026 11h37",
+    "mes": "2026-11",
+    "rotulo": "novembro de 2026",
+    "url": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/alocacao-de-agua-e-marcos-regulatorios/alocacao-de-agua/serrinha-ii_11-2026.pdf",
+    "publicado_em": "16/12/2026 15h48",
     "campanha": "2026-2027"
    }
   },
@@ -927,6 +941,23 @@
     "volume_hm3": 71.82,
     "capacidade_hm3": 136.0,
     "cota_m": 70.74,
+    "dias": 0
+   },
+   "alertas": []
+  },
+  {
+   "res_id": 12216,
+   "sistema": "itans",
+   "nome": "Itans",
+   "uf": "RN",
+   "lat": -6.49007,
+   "lon": -37.06659,
+   "medicao": {
+    "data": "2026-12-16",
+    "volume_pct": 0.33,
+    "volume_hm3": 0.27,
+    "capacidade_hm3": 81.75,
+    "cota_m": 16.0,
     "dias": 0
    },
    "alertas": []
