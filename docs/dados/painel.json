@@ -1,11 +1,11 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-17T07:20-03:00",
+ "gerado_em": "2026-12-17T08:20-03:00",
  "fontes": {
   "medicao": {
    "nome": "SAR – Sistema de Acompanhamento de Reservatórios (ANA)",
    "url": "https://www.ana.gov.br/sar/",
-   "lido_em": "2026-12-17T07:20-03:00"
+   "lido_em": "2026-12-17T08:20-03:00"
   },
   "boletins": {
    "nome": "Agência Nacional de Águas e Saneamento Básico (ANA) – Coordenação de Marcos Regulatórios e Alocação de Água (COMAR)",
@@ -511,12 +511,12 @@
    "lat": -6.79821,
    "lon": -38.57026,
    "medicao": {
-    "data": "2026-12-16",
-    "volume_pct": 40.24,
-    "volume_hm3": 32.35,
+    "data": "2026-12-17",
+    "volume_pct": 40.17,
+    "volume_hm3": 32.29,
     "capacidade_hm3": 80.39,
-    "cota_m": 97.05,
-    "dias": 1
+    "cota_m": 97.04,
+    "dias": 0
    },
    "alertas": []
   },
@@ -562,12 +562,12 @@
    "lat": -7.6296,
    "lon": -38.59549,
    "medicao": {
-    "data": "2026-12-16",
+    "data": "2026-12-17",
     "volume_pct": 12.56,
     "volume_hm3": 3.28,
     "capacidade_hm3": 26.12,
     "cota_m": 86.2,
-    "dias": 1
+    "dias": 0
    },
    "alertas": []
   },
@@ -783,12 +783,12 @@
    "lat": -14.98052,
    "lon": -41.40402,
    "medicao": {
-    "data": "2026-12-12",
-    "volume_pct": 63.16,
-    "volume_hm3": 15.0,
+    "data": "2026-12-17",
+    "volume_pct": 62.91,
+    "volume_hm3": 14.94,
     "capacidade_hm3": 23.75,
-    "cota_m": 388.59,
-    "dias": 5
+    "cota_m": 388.56,
+    "dias": 0
    },
    "alertas": []
   },
@@ -885,12 +885,12 @@
    "lat": -10.30119,
    "lon": -39.78479,
    "medicao": {
-    "data": "2026-12-16",
-    "volume_pct": 56.14,
-    "volume_hm3": 7.68,
+    "data": "2026-12-17",
+    "volume_pct": 55.99,
+    "volume_hm3": 7.66,
     "capacidade_hm3": 13.68,
-    "cota_m": 390.07,
-    "dias": 1
+    "cota_m": 390.06,
+    "dias": 0
    },
    "alertas": []
   },
@@ -953,12 +953,12 @@
    "lat": -6.49007,
    "lon": -37.06659,
    "medicao": {
-    "data": "2026-12-16",
+    "data": "2026-12-17",
     "volume_pct": 0.33,
     "volume_hm3": 0.27,
     "capacidade_hm3": 81.75,
     "cota_m": 16.0,
-    "dias": 1
+    "dias": 0
    },
    "alertas": []
   },
