@@ -1,11 +1,11 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-20T17:40-03:00",
+ "gerado_em": "2026-12-21T00:20-03:00",
  "fontes": {
   "medicao": {
    "nome": "SAR – Sistema de Acompanhamento de Reservatórios (ANA)",
    "url": "https://www.ana.gov.br/sar/",
-   "lido_em": "2026-12-20T17:40-03:00"
+   "lido_em": "2026-12-21T00:20-03:00"
   },
   "boletins": {
    "nome": "Agência Nacional de Águas e Saneamento Básico (ANA) – Coordenação de Marcos Regulatórios e Alocação de Água (COMAR)",
@@ -414,7 +414,7 @@
     "volume_hm3": 30.63,
     "capacidade_hm3": 29.86,
     "cota_m": 45.6,
-    "dias": 0
+    "dias": 1
    },
    "alertas": []
   },
@@ -431,7 +431,7 @@
     "volume_hm3": 47.77,
     "capacidade_hm3": 48.11,
     "cota_m": 327.16,
-    "dias": 2
+    "dias": 3
    },
    "alertas": []
   },
@@ -448,7 +448,7 @@
     "volume_hm3": 187.1,
     "capacidade_hm3": 466.53,
     "cota_m": 369.73,
-    "dias": 0
+    "dias": 1
    },
    "alertas": []
   },
@@ -465,7 +465,7 @@
     "volume_hm3": 4.43,
     "capacidade_hm3": 44.86,
     "cota_m": 67.01,
-    "dias": 2
+    "dias": 3
    },
    "alertas": []
   },
@@ -482,7 +482,7 @@
     "volume_hm3": 261.18,
     "capacidade_hm3": 744.14,
     "cota_m": 235.58,
-    "dias": 2
+    "dias": 3
    },
    "alertas": []
   },
@@ -499,7 +499,7 @@
     "volume_hm3": 197.3,
     "capacidade_hm3": 545.02,
     "cota_m": 235.96,
-    "dias": 2
+    "dias": 3
    },
    "alertas": []
   },
@@ -516,7 +516,7 @@
     "volume_hm3": 32.02,
     "capacidade_hm3": 80.39,
     "cota_m": 97.0,
-    "dias": 0
+    "dias": 1
    },
    "alertas": []
   },
@@ -533,7 +533,7 @@
     "volume_hm3": 118.72,
     "capacidade_hm3": 293.62,
     "cota_m": 309.4,
-    "dias": 0
+    "dias": 1
    },
    "alertas": []
   },
@@ -550,7 +550,7 @@
     "volume_hm3": 19.76,
     "capacidade_hm3": 40.58,
     "cota_m": 242.97,
-    "dias": 0
+    "dias": 1
    },
    "alertas": []
   },
@@ -567,7 +567,7 @@
     "volume_hm3": 3.27,
     "capacidade_hm3": 26.12,
     "cota_m": 86.18,
-    "dias": 0
+    "dias": 1
    },
    "alertas": []
   },
@@ -584,7 +584,7 @@
     "volume_hm3": 857.41,
     "capacidade_hm3": 2373.07,
     "cota_m": 43.94,
-    "dias": 0
+    "dias": 1
    },
    "alertas": []
   },
@@ -601,7 +601,7 @@
     "volume_hm3": 45.75,
     "capacidade_hm3": 77.6,
     "cota_m": 42.69,
-    "dias": 1
+    "dias": 2
    },
    "alertas": []
   },
@@ -618,7 +618,7 @@
     "volume_hm3": 4.24,
     "capacidade_hm3": 23.55,
     "cota_m": 118.85,
-    "dias": 0
+    "dias": 1
    },
    "alertas": []
   },
@@ -635,7 +635,7 @@
     "volume_hm3": 2.59,
     "capacidade_hm3": 61.85,
     "cota_m": 86.76,
-    "dias": 0
+    "dias": 1
    },
    "alertas": []
   },
@@ -652,7 +652,7 @@
     "volume_hm3": 6.65,
     "capacidade_hm3": 25.71,
     "cota_m": 176.59,
-    "dias": 0
+    "dias": 1
    },
    "alertas": []
   },
@@ -669,7 +669,7 @@
     "volume_hm3": 11.75,
     "capacidade_hm3": 44.42,
     "cota_m": 292.98,
-    "dias": 18
+    "dias": 19
    },
    "alertas": []
   },
@@ -686,7 +686,7 @@
     "volume_hm3": 165.78,
     "capacidade_hm3": 229.09,
     "cota_m": 408.48,
-    "dias": 1
+    "dias": 2
    },
    "alertas": []
   },
@@ -703,7 +703,7 @@
     "volume_hm3": 48.91,
     "capacidade_hm3": 99.35,
     "cota_m": 1018.37,
-    "dias": 2
+    "dias": 3
    },
    "alertas": []
   },
@@ -720,7 +720,7 @@
     "volume_hm3": 0.04,
     "capacidade_hm3": 53.8,
     "cota_m": 443.77,
-    "dias": 0
+    "dias": 1
    },
    "alertas": []
   },
@@ -737,7 +737,7 @@
     "volume_hm3": 14.67,
     "capacidade_hm3": 51.09,
     "cota_m": 504.66,
-    "dias": 2
+    "dias": 3
    },
    "alertas": []
   },
@@ -754,7 +754,7 @@
     "volume_hm3": 1.41,
     "capacidade_hm3": 4.58,
     "cota_m": 696.53,
-    "dias": 0
+    "dias": 1
    },
    "alertas": []
   },
@@ -771,7 +771,7 @@
     "volume_hm3": 11.23,
     "capacidade_hm3": 166.92,
     "cota_m": 497.71,
-    "dias": 1
+    "dias": 2
    },
    "alertas": []
   },
@@ -788,7 +788,7 @@
     "volume_hm3": 14.94,
     "capacidade_hm3": 23.75,
     "cota_m": 388.56,
-    "dias": 3
+    "dias": 4
    },
    "alertas": []
   },
@@ -805,7 +805,7 @@
     "volume_hm3": 12.94,
     "capacidade_hm3": 45.26,
     "cota_m": 616.84,
-    "dias": 1
+    "dias": 2
    },
    "alertas": []
   },
@@ -822,7 +822,7 @@
     "volume_hm3": 38.23,
     "capacidade_hm3": 61.34,
     "cota_m": 664.08,
-    "dias": 0
+    "dias": 1
    },
    "alertas": []
   },
@@ -839,7 +839,7 @@
     "volume_hm3": 36.28,
     "capacidade_hm3": 65.71,
     "cota_m": 493.18,
-    "dias": 2
+    "dias": 3
    },
    "alertas": []
   },
@@ -856,7 +856,7 @@
     "volume_hm3": 83.44,
     "capacidade_hm3": 131.44,
     "cota_m": 493.13,
-    "dias": 7
+    "dias": 8
    },
    "alertas": []
   },
@@ -873,7 +873,7 @@
     "volume_hm3": 286.51,
     "capacidade_hm3": 529.59,
     "cota_m": 546.44,
-    "dias": 0
+    "dias": 1
    },
    "alertas": []
   },
@@ -890,7 +890,7 @@
     "volume_hm3": 7.61,
     "capacidade_hm3": 13.68,
     "cota_m": 390.03,
-    "dias": 0
+    "dias": 1
    },
    "alertas": []
   },
@@ -907,7 +907,7 @@
     "volume_hm3": 3.35,
     "capacidade_hm3": 71.47,
     "cota_m": 392.86,
-    "dias": 2
+    "dias": 3
    },
    "alertas": []
   },
@@ -924,7 +924,7 @@
     "volume_hm3": 121.81,
     "capacidade_hm3": 246.4,
     "cota_m": 352.51,
-    "dias": 4
+    "dias": 5
    },
    "alertas": []
   },
@@ -941,7 +941,7 @@
     "volume_hm3": 71.42,
     "capacidade_hm3": 136.0,
     "cota_m": 70.69,
-    "dias": 0
+    "dias": 1
    },
    "alertas": []
   },
@@ -958,7 +958,7 @@
     "volume_hm3": 0.27,
     "capacidade_hm3": 81.75,
     "cota_m": 16.0,
-    "dias": 2
+    "dias": 3
    },
    "alertas": []
   },
@@ -975,7 +975,7 @@
     "volume_hm3": 63.46,
     "capacidade_hm3": 311.08,
     "cota_m": 385.36,
-    "dias": 6
+    "dias": 7
    },
    "alertas": []
   },
@@ -992,7 +992,7 @@
     "volume_hm3": 4.58,
     "capacidade_hm3": 204.82,
     "cota_m": 249.2,
-    "dias": 2
+    "dias": 3
    },
    "alertas": []
   }
