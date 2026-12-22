@@ -1,11 +1,11 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-22T07:20-03:00",
+ "gerado_em": "2026-12-22T08:20-03:00",
  "fontes": {
   "medicao": {
    "nome": "SAR – Sistema de Acompanhamento de Reservatórios (ANA)",
    "url": "https://www.ana.gov.br/sar/",
-   "lido_em": "2026-12-22T07:20-03:00"
+   "lido_em": "2026-12-22T08:20-03:00"
   },
   "boletins": {
    "nome": "Agência Nacional de Águas e Saneamento Básico (ANA) – Coordenação de Marcos Regulatórios e Alocação de Água (COMAR)",
@@ -562,12 +562,12 @@
    "lat": -7.6296,
    "lon": -38.59549,
    "medicao": {
-    "data": "2026-12-21",
+    "data": "2026-12-22",
     "volume_pct": 12.44,
     "volume_hm3": 3.25,
     "capacidade_hm3": 26.12,
     "cota_m": 86.16,
-    "dias": 1
+    "dias": 0
    },
    "alertas": []
   },
@@ -630,12 +630,12 @@
    "lat": -6.64616,
    "lon": -37.19835,
    "medicao": {
-    "data": "2026-12-21",
+    "data": "2026-12-22",
     "volume_pct": 4.16,
     "volume_hm3": 2.57,
     "capacidade_hm3": 61.85,
     "cota_m": 86.75,
-    "dias": 1
+    "dias": 0
    },
    "alertas": []
   },
@@ -647,12 +647,12 @@
    "lat": -6.62915,
    "lon": -37.14871,
    "medicao": {
-    "data": "2026-12-21",
-    "volume_pct": 25.79,
-    "volume_hm3": 6.63,
+    "data": "2026-12-22",
+    "volume_pct": 25.63,
+    "volume_hm3": 6.59,
     "capacidade_hm3": 25.71,
-    "cota_m": 176.58,
-    "dias": 1
+    "cota_m": 176.56,
+    "dias": 0
    },
    "alertas": []
   },
@@ -885,12 +885,12 @@
    "lat": -10.30119,
    "lon": -39.78479,
    "medicao": {
-    "data": "2026-12-21",
-    "volume_pct": 55.48,
-    "volume_hm3": 7.59,
+    "data": "2026-12-22",
+    "volume_pct": 55.41,
+    "volume_hm3": 7.58,
     "capacidade_hm3": 13.68,
-    "cota_m": 390.02,
-    "dias": 1
+    "cota_m": 390.01,
+    "dias": 0
    },
    "alertas": []
   },
@@ -953,12 +953,12 @@
    "lat": -6.49007,
    "lon": -37.06659,
    "medicao": {
-    "data": "2026-12-21",
+    "data": "2026-12-22",
     "volume_pct": 0.33,
     "volume_hm3": 0.27,
     "capacidade_hm3": 81.75,
     "cota_m": 16.0,
-    "dias": 1
+    "dias": 0
    },
    "alertas": []
   },
