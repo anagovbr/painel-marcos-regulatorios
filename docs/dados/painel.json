@@ -1,11 +1,11 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-25T06:33-03:00",
+ "gerado_em": "2026-12-25T07:20-03:00",
  "fontes": {
   "medicao": {
    "nome": "SAR – Sistema de Acompanhamento de Reservatórios (ANA)",
    "url": "https://www.ana.gov.br/sar/",
-   "lido_em": "2026-12-25T06:33-03:00"
+   "lido_em": "2026-12-25T07:20-03:00"
   },
   "boletins": {
    "nome": "Agência Nacional de Águas e Saneamento Básico (ANA) – Coordenação de Marcos Regulatórios e Alocação de Água (COMAR)",
@@ -443,12 +443,12 @@
    "lat": -7.48732,
    "lon": -36.13956,
    "medicao": {
-    "data": "2026-12-24",
-    "volume_pct": 39.8,
-    "volume_hm3": 185.7,
+    "data": "2026-12-25",
+    "volume_pct": 39.76,
+    "volume_hm3": 185.47,
     "capacidade_hm3": 466.53,
-    "cota_m": 369.67,
-    "dias": 1
+    "cota_m": 369.66,
+    "dias": 0
    },
    "alertas": []
   },
@@ -596,12 +596,12 @@
    "lat": -5.64931,
    "lon": -36.93003,
    "medicao": {
-    "data": "2026-12-24",
-    "volume_pct": 58.44,
-    "volume_hm3": 45.35,
+    "data": "2026-12-25",
+    "volume_pct": 58.35,
+    "volume_hm3": 45.28,
     "capacidade_hm3": 77.6,
-    "cota_m": 42.64,
-    "dias": 1
+    "cota_m": 42.63,
+    "dias": 0
    },
    "alertas": []
   },
@@ -613,12 +613,12 @@
    "lat": -6.41004,
    "lon": -36.79688,
    "medicao": {
-    "data": "2026-12-24",
-    "volume_pct": 17.58,
-    "volume_hm3": 4.14,
+    "data": "2026-12-25",
+    "volume_pct": 17.45,
+    "volume_hm3": 4.11,
     "capacidade_hm3": 23.55,
-    "cota_m": 118.81,
-    "dias": 1
+    "cota_m": 118.8,
+    "dias": 0
    },
    "alertas": []
   },
@@ -630,12 +630,12 @@
    "lat": -6.64616,
    "lon": -37.19835,
    "medicao": {
-    "data": "2026-12-24",
+    "data": "2026-12-25",
     "volume_pct": 4.11,
     "volume_hm3": 2.54,
     "capacidade_hm3": 61.85,
     "cota_m": 86.73,
-    "dias": 1
+    "dias": 0
    },
    "alertas": []
   },
@@ -647,12 +647,12 @@
    "lat": -6.62915,
    "lon": -37.14871,
    "medicao": {
-    "data": "2026-12-24",
-    "volume_pct": 25.55,
-    "volume_hm3": 6.57,
+    "data": "2026-12-25",
+    "volume_pct": 25.28,
+    "volume_hm3": 6.5,
     "capacidade_hm3": 25.71,
-    "cota_m": 176.55,
-    "dias": 1
+    "cota_m": 176.52,
+    "dias": 0
    },
    "alertas": []
   },
@@ -936,12 +936,12 @@
    "lat": -5.63328,
    "lon": -35.65479,
    "medicao": {
-    "data": "2026-12-24",
-    "volume_pct": 52.29,
-    "volume_hm3": 71.11,
+    "data": "2026-12-25",
+    "volume_pct": 52.23,
+    "volume_hm3": 71.03,
     "capacidade_hm3": 136.0,
-    "cota_m": 70.65,
-    "dias": 1
+    "cota_m": 70.64,
+    "dias": 0
    },
    "alertas": []
   },
