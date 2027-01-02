@@ -1,11 +1,11 @@
 {
  "versao": 1,
- "gerado_em": "2027-01-01T18:40-03:00",
+ "gerado_em": "2027-01-02T00:20-03:00",
  "fontes": {
   "medicao": {
    "nome": "SAR – Sistema de Acompanhamento de Reservatórios (ANA)",
    "url": "https://www.ana.gov.br/sar/",
-   "lido_em": "2027-01-01T18:40-03:00"
+   "lido_em": "2027-01-02T00:20-03:00"
   },
   "boletins": {
    "nome": "Agência Nacional de Águas e Saneamento Básico (ANA) – Coordenação de Marcos Regulatórios e Alocação de Água (COMAR)",
@@ -414,7 +414,7 @@
     "volume_hm3": 30.63,
     "capacidade_hm3": 29.86,
     "cota_m": 45.6,
-    "dias": 2
+    "dias": 3
    },
    "alertas": []
   },
@@ -431,7 +431,7 @@
     "volume_hm3": 47.94,
     "capacidade_hm3": 48.11,
     "cota_m": 327.18,
-    "dias": 1
+    "dias": 2
    },
    "alertas": []
   },
@@ -448,7 +448,7 @@
     "volume_hm3": 182.92,
     "capacidade_hm3": 466.53,
     "cota_m": 369.55,
-    "dias": 0
+    "dias": 1
    },
    "alertas": []
   },
@@ -465,7 +465,7 @@
     "volume_hm3": 4.17,
     "capacidade_hm3": 44.86,
     "cota_m": 66.86,
-    "dias": 1
+    "dias": 2
    },
    "alertas": []
   },
@@ -482,7 +482,7 @@
     "volume_hm3": 253.06,
     "capacidade_hm3": 744.14,
     "cota_m": 235.32,
-    "dias": 1
+    "dias": 2
    },
    "alertas": []
   },
@@ -499,7 +499,7 @@
     "volume_hm3": 192.22,
     "capacidade_hm3": 545.02,
     "cota_m": 235.76,
-    "dias": 1
+    "dias": 2
    },
    "alertas": []
   },
@@ -516,7 +516,7 @@
     "volume_hm3": 31.22,
     "capacidade_hm3": 80.39,
     "cota_m": 96.88,
-    "dias": 0
+    "dias": 1
    },
    "alertas": []
   },
@@ -533,7 +533,7 @@
     "volume_hm3": 116.96,
     "capacidade_hm3": 293.62,
     "cota_m": 309.29,
-    "dias": 2
+    "dias": 3
    },
    "alertas": []
   },
@@ -550,7 +550,7 @@
     "volume_hm3": 18.86,
     "capacidade_hm3": 40.58,
     "cota_m": 242.73,
-    "dias": 0
+    "dias": 1
    },
    "alertas": []
   },
@@ -567,7 +567,7 @@
     "volume_hm3": 3.18,
     "capacidade_hm3": 26.12,
     "cota_m": 86.07,
-    "dias": 0
+    "dias": 1
    },
    "alertas": []
   },
@@ -584,7 +584,7 @@
     "volume_hm3": 846.92,
     "capacidade_hm3": 2373.07,
     "cota_m": 43.83,
-    "dias": 1
+    "dias": 2
    },
    "alertas": []
   },
@@ -601,7 +601,7 @@
     "volume_hm3": 44.81,
     "capacidade_hm3": 77.6,
     "cota_m": 42.57,
-    "dias": 1
+    "dias": 2
    },
    "alertas": []
   },
@@ -618,7 +618,7 @@
     "volume_hm3": 3.97,
     "capacidade_hm3": 23.55,
     "cota_m": 118.74,
-    "dias": 0
+    "dias": 1
    },
    "alertas": []
   },
@@ -635,7 +635,7 @@
     "volume_hm3": 2.42,
     "capacidade_hm3": 61.85,
     "cota_m": 86.65,
-    "dias": 0
+    "dias": 1
    },
    "alertas": []
   },
@@ -652,7 +652,7 @@
     "volume_hm3": 6.36,
     "capacidade_hm3": 25.71,
     "cota_m": 176.45,
-    "dias": 0
+    "dias": 1
    },
    "alertas": []
   },
@@ -669,9 +669,11 @@
     "volume_hm3": 11.75,
     "capacidade_hm3": 44.42,
     "cota_m": 292.98,
-    "dias": 30
+    "dias": 31
    },
-   "alertas": []
+   "alertas": [
+    "medicao_antiga"
+   ]
   },
   {
    "res_id": 12020,
@@ -686,7 +688,7 @@
     "volume_hm3": 163.32,
     "capacidade_hm3": 229.09,
     "cota_m": 408.32,
-    "dias": 1
+    "dias": 2
    },
    "alertas": []
   },
@@ -703,7 +705,7 @@
     "volume_hm3": 48.13,
     "capacidade_hm3": 99.35,
     "cota_m": 1018.22,
-    "dias": 9
+    "dias": 10
    },
    "alertas": []
   },
@@ -720,7 +722,7 @@
     "volume_hm3": 0.01,
     "capacidade_hm3": 53.8,
     "cota_m": 443.15,
-    "dias": 0
+    "dias": 1
    },
    "alertas": []
   },
@@ -737,7 +739,7 @@
     "volume_hm3": 13.99,
     "capacidade_hm3": 51.09,
     "cota_m": 504.39,
-    "dias": 1
+    "dias": 2
    },
    "alertas": []
   },
@@ -754,7 +756,7 @@
     "volume_hm3": 1.31,
     "capacidade_hm3": 4.58,
     "cota_m": 696.35,
-    "dias": 0
+    "dias": 1
    },
    "alertas": []
   },
@@ -771,7 +773,7 @@
     "volume_hm3": 10.62,
     "capacidade_hm3": 166.92,
     "cota_m": 497.36,
-    "dias": 1
+    "dias": 2
    },
    "alertas": []
   },
@@ -788,7 +790,7 @@
     "volume_hm3": 14.66,
     "capacidade_hm3": 23.75,
     "cota_m": 388.43,
-    "dias": 1
+    "dias": 2
    },
    "alertas": []
   },
@@ -805,7 +807,7 @@
     "volume_hm3": 12.6,
     "capacidade_hm3": 45.26,
     "cota_m": 616.69,
-    "dias": 1
+    "dias": 2
    },
    "alertas": []
   },
@@ -822,7 +824,7 @@
     "volume_hm3": 37.23,
     "capacidade_hm3": 61.34,
     "cota_m": 663.79,
-    "dias": 0
+    "dias": 1
    },
    "alertas": []
   },
@@ -839,7 +841,7 @@
     "volume_hm3": 34.91,
     "capacidade_hm3": 65.71,
     "cota_m": 493.02,
-    "dias": 6
+    "dias": 7
    },
    "alertas": []
   },
@@ -856,7 +858,7 @@
     "volume_hm3": 79.06,
     "capacidade_hm3": 131.44,
     "cota_m": 492.78,
-    "dias": 1
+    "dias": 2
    },
    "alertas": []
   },
@@ -873,7 +875,7 @@
     "volume_hm3": 280.0,
     "capacidade_hm3": 529.59,
     "cota_m": 546.22,
-    "dias": 0
+    "dias": 1
    },
    "alertas": []
   },
@@ -890,7 +892,7 @@
     "volume_hm3": 7.43,
     "capacidade_hm3": 13.68,
     "cota_m": 389.91,
-    "dias": 0
+    "dias": 1
    },
    "alertas": []
   },
@@ -907,7 +909,7 @@
     "volume_hm3": 2.87,
     "capacidade_hm3": 71.47,
     "cota_m": 392.6,
-    "dias": 4
+    "dias": 5
    },
    "alertas": []
   },
@@ -924,7 +926,7 @@
     "volume_hm3": 117.74,
     "capacidade_hm3": 246.4,
     "cota_m": 352.27,
-    "dias": 2
+    "dias": 3
    },
    "alertas": []
   },
@@ -941,7 +943,7 @@
     "volume_hm3": 70.24,
     "capacidade_hm3": 136.0,
     "cota_m": 70.54,
-    "dias": 0
+    "dias": 1
    },
    "alertas": []
   },
@@ -958,7 +960,7 @@
     "volume_hm3": 0.27,
     "capacidade_hm3": 81.75,
     "cota_m": 16.0,
-    "dias": 2
+    "dias": 3
    },
    "alertas": []
   },
@@ -975,7 +977,7 @@
     "volume_hm3": 61.74,
     "capacidade_hm3": 311.08,
     "cota_m": 385.24,
-    "dias": 11
+    "dias": 12
    },
    "alertas": []
   },
@@ -992,7 +994,7 @@
     "volume_hm3": 4.16,
     "capacidade_hm3": 204.82,
     "cota_m": 248.69,
-    "dias": 2
+    "dias": 3
    },
    "alertas": []
   }
